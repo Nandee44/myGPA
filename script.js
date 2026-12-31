@@ -10,7 +10,7 @@ createCourseBtn.onclick = () => {
  
     courseCount++;
     number = courseCount;
-    courseList.insertAdjacentHTML("afterend", `
+    courseList.insertAdjacentHTML("beforeend", `
     <div class="course" id="course-${number}">
                 <input type="text" name="course-name" placeholder="course name">
                 <input type="number" value="3">
