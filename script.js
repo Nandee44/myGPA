@@ -1,16 +1,26 @@
-const grade = [{"A+":4.0},
-    {"A":4.0}, {"A-":3.67}, {"B+":3.33}, {"B":3.0}, {"B-": 2.67},
-    {"C+":2.33}, {"C":2.0}, {"C-":1.67}, {"D+":1.33}, {"D":1.0}, {"F":0.0}];
+const testgrade = {"A":4.0, "B":3.0, "C":2.0};
+const courseList = document.getElementById("course-list");
 
-let courseCount = 4;
-for (let i = 0; i <= courseCount; i++) {
-    console.log("hi")
-}
+let courseCount = 1;
 
-function createCourse() {
-    //get table
-    //create row
-    //fill row with input elements
-    // create and add selector with options
-    //loop through array to create options
-}
+let courseArray = [];
+
+const createCourseBtn = document.getElementById("add-course");
+createCourseBtn.onclick = () => {
+ 
+    courseCount++;
+    number = courseCount;
+    courseList.insertAdjacentHTML("afterend", `
+    <div class="course" id="course-${number}">
+                <input type="text" name="course-name" placeholder="course name">
+                <input type="number" value="3">
+                <select name="letter-grade">
+                    <option value=4>A</option>
+                    <option value=3>B</option>
+                    <option value=2>C</option>
+                </select>
+                <button class="delete-course">X</button>
+            </div>
+    `);
+};
+    
